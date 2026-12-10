@@ -1,16 +1,3 @@
 {
-  "missatges": [
-    {
-      "id": "prova-2026-12-10",
-      "des_de": "2026-12-10",
-      "fins": "2026-12-11",
-      "titol": {"en": "Test message", "es": "Mensaje de prueba", "ca": "Missatge de prova"},
-      "text": {
-        "en": "This is how the game's messages look. Here's a small gift to try it out.",
-        "es": "Así se ven los mensajes del juego. Aquí tienes un regalito para probarlo.",
-        "ca": "Així es veuen els missatges del joc. Aquí tens un regalet per provar-ho."
-      },
-      "regal": {"estrelles": 5, "sols": 20}
-    }
-  ]
+  "missatges": []
 }
